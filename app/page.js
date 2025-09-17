@@ -1,1 +1,154 @@
-'use client'; import { useState } from 'react'; export default function Home() { const [kpis] = useState({active_creators: 0,alerts_count: 0,superstars: 0}); return (<div style={{minHeight: '100vh',background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'}}><header style={{padding: '20px 40px',background: 'rgba(255,255,255,0.1)',backdropFilter: 'blur(10px)',borderBottom: '1px solid rgba(255,255,255,0.2)'}}><div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}><h1 style={{color: 'white',fontSize: '28px',fontWeight: '700',margin: 0,display: 'flex',alignItems: 'center',gap: '10px'}}>🎯 SoulTracker Analytics</h1><nav style={{ display: 'flex', gap: '20px' }}><a href="/dashboard" style={{color: 'white',textDecoration: 'none',padding: '10px 20px',borderRadius: '25px',background: 'rgba(255,255,255,0.2)'}}>📊 Dashboard</a><a href="/upload" style={{color: 'white',textDecoration: 'none',padding: '10px 20px',borderRadius: '25px',background: 'rgba(255,255,255,0.2)'}}>📤 Upload</a></nav></div></header><main style={{ padding: '60px 40px' }}><div style={{ textAlign: 'center', marginBottom: '60px' }}><h2 style={{color: 'white',fontSize: '48px',fontWeight: '300',margin: '0 0 20px 0',textShadow: '0 2px 10px rgba(0,0,0,0.3)'}}>Analytics Dashboard</h2></div><div style={{display: 'grid',gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',gap: '30px',maxWidth: '1200px',margin: '0 auto'}}><div style={{background: 'rgba(255,255,255,0.15)',backdropFilter: 'blur(20px)',borderRadius: '20px',padding: '40px',textAlign: 'center',border: '1px solid rgba(255,255,255,0.2)',boxShadow: '0 8px 32px rgba(0,0,0,0.1)'}}><div style={{fontSize: '60px',marginBottom: '20px'}}>👥</div><h3 style={{color: 'white',fontSize: '24px',fontWeight: '600',margin: '0 0 10px 0'}}>Active Creators</h3><p style={{color: '#4ECDC4',fontSize: '48px',fontWeight: '700',margin: '0 0 10px 0'}}>{kpis.active_creators}</p></div><div style={{background: 'rgba(255,255,255,0.15)',backdropFilter: 'blur(20px)',borderRadius: '20px',padding: '40px',textAlign: 'center',border: '1px solid rgba(255,255,255,0.2)',boxShadow: '0 8px 32px rgba(0,0,0,0.1)'}}><div style={{fontSize: '60px',marginBottom: '20px'}}>🚨</div><h3 style={{color: 'white',fontSize: '24px',fontWeight: '600',margin: '0 0 10px 0'}}>Active Alerts</h3><p style={{color: '#FF6B6B',fontSize: '48px',fontWeight: '700',margin: '0 0 10px 0'}}>{kpis.alerts_count}</p></div><div style={{background: 'rgba(255,255,255,0.15)',backdropFilter: 'blur(20px)',borderRadius: '20px',padding: '40px',textAlign: 'center',border: '1px solid rgba(255,255,255,0.2)',boxShadow: '0 8px 32px rgba(0,0,0,0.1)'}}><div style={{fontSize: '60px',marginBottom: '20px'}}>⭐</div><h3 style={{color: 'white',fontSize: '24px',fontWeight: '600',margin: '0 0 10px 0'}}>Superstars</h3><p style={{color: '#FFD93D',fontSize: '48px',fontWeight: '700',margin: '0 0 10px 0'}}>{kpis.superstars}</p></div></div></main></div>);}
+'use client'
+
+export default function Home() {
+  return (
+    <div style={{
+      minHeight: '100vh',
+      backgroundColor: '#000000',
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      justifyContent: 'center',
+      padding: '40px 20px',
+      fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+    }}>
+      <h1 style={{
+        color: '#FFFFFF',
+        fontSize: '32px',
+        fontWeight: '700',
+        textAlign: 'center',
+        marginBottom: '8px'
+      }}>
+        SoulTracker Analytics
+      </h1>
+      
+      <p style={{
+        color: '#888888',
+        fontSize: '18px',
+        textAlign: 'center',
+        marginBottom: '80px'
+      }}>
+        Panel del Administrador
+      </p>
+      
+      <div style={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '20px',
+        width: '100%',
+        maxWidth: '320px'
+      }}>
+        <a 
+          href="/dashboard"
+          style={{
+            backgroundColor: '#6366F1',
+            color: '#FFFFFF',
+            padding: '18px 24px',
+            borderRadius: '12px',
+            textDecoration: 'none',
+            textAlign: 'center',
+            fontSize: '18px',
+            fontWeight: '600'
+          }}
+        >
+          Ir al Dashboard
+        </a>
+        
+        <a 
+          href="/upload"
+          style={{
+            backgroundColor: 'transparent',
+            color: '#6366F1',
+            padding: '18px 24px',
+            borderRadius: '12px',
+            textDecoration: 'none',
+            textAlign: 'center',
+            fontSize: '18px',
+            fontWeight: '600',
+            border: '2px solid #6366F1'
+          }}
+        >
+          Cargar Reporte
+        </a>
+      </div>
+    </div>
+  )
+}
+EOF}
+cd ~/Desktop/soultracker-pro && cat << 'EOF' > app/page.js
+'use client'
+
+export default function Home() {
+  return (
+    <div style={{
+      minHeight: '100vh',
+      backgroundColor: '#000000',
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      justifyContent: 'center',
+      padding: '40px 20px',
+      fontFamily: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
+    }}>
+      <h1 style={{
+        color: '#FFFFFF',
+        fontSize: '32px',
+        fontWeight: '700',
+        textAlign: 'center',
+        marginBottom: '8px'
+      }}>
+        SoulTracker Analytics
+      </h1>
+      
+      <p style={{
+        color: '#888888',
+        fontSize: '18px',
+        textAlign: 'center',
+        marginBottom: '80px'
+      }}>
+        Panel del Administrador
+      </p>
+      
+      <div style={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '20px',
+        width: '100%',
+        maxWidth: '320px'
+      }}>
+        <a 
+          href="/dashboard"
+          style={{
+            backgroundColor: '#6366F1',
+            color: '#FFFFFF',
+            padding: '18px 24px',
+            borderRadius: '12px',
+            textDecoration: 'none',
+            textAlign: 'center',
+            fontSize: '18px',
+            fontWeight: '600'
+          }}
+        >
+          Ir al Dashboard
+        </a>
+        
+        <a 
+          href="/upload"
+          style={{
+            backgroundColor: 'transparent',
+            color: '#6366F1',
+            padding: '18px 24px',
+            borderRadius: '12px',
+            textDecoration: 'none',
+            textAlign: 'center',
+            fontSize: '18px',
+            fontWeight: '600',
+            border: '2px solid #6366F1'
+          }}
+        >
+          Cargar Reporte
+        </a>
+      </div>
+    </div>
+  )
+}
